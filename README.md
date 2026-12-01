@@ -1,2 +1,2 @@
 # testing-grounds
-this is Nill Abstractia's training repository
+this is Nill Abstractia's testing repository
